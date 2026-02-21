@@ -1,9 +1,7 @@
 <!-- ================= HEADER ================= -->
-
-<p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=30&pause=1000&center=true&vCenter=true&width=900&lines=Hi+👋+I'm+Ayani+Budara+Herath;Business+Analyst+%7C+UI%2FUX+Engineer;Turning+Ideas+into+Smart+Digital+Solutions" />
-  </a>
+<a href="https://git.io/typing-svg" align="center">
+  <img align="center" src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=30&pause=1000&center=true&vCenter=true&random=false&width=800&lines=Hi%F0%9F%91%8B+I+am+Ayani+Budara+Herath" alt="Typing SVG" />
+</a>
 </p>
 
 <h3 align="center">
