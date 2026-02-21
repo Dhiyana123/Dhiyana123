@@ -1,6 +1,6 @@
 <!-- ================= HEADER ================= -->
 <a href="https://git.io/typing-svg" align="center">
-  <img align="center" src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=30&pause=1000&center=true&vCenter=true&random=false&width=800&lines=Hi%F0%9F%91%8B+I+am+Ayani+Budara+Herath" alt="Typing SVG" />
+  <img align="center" src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=30&pause=1000&center=true&vCenter=true&random=false&width=800&lines=Hi%F0%9F%91%8B+I+am+Dhiyana+Thivrani+Pelendagama" alt="Typing SVG" />
 </a>
 </p>
 
